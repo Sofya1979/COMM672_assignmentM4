@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  line-height: 2em;
+  background-color: #EDEDED;
+}
+h1, h2, h3{
+  color: blue;
+  border-bottom: 1px solid #929CA4;
+  padding-bottom: 5px; /* Adds space between text and border */
+  width: 100%;
+}
+
+/* Select the first paragraph in the body and set the first letter to 30px */
+.welcome:first-of-type::first-letter {
+  font-size: 30px;
+}
+.features {
+    color: #CC1C0D;
+    font-weight: bold; /* or use the numeric value 700 */
+}
+#testimonial1, #testimonial2 {
+    font-style: italic;
+    margin-left: 50px;
+}
+a[href="https://mittens.com"]:link {
+  color: green; /* Sets the color to green when unvisited */
+  text-decoration: underline; /* Adds an underline to the unvisited link */
+}
+
+/* Styles for the link on hover (using attribute selector and pseudo-class) */
+a[href="https://mittens.com"]:hover {
+  color: orange; /* Sets the color to orange on hover */
+  text-decoration: none; /* Removes the underline on hover */
+}
+ul {
+    list-style-type: none; /* Removes the bullets */
+    padding: 0;           /* Removes default left padding */
+    margin: 0;            /* Optional: removes default margins */
+}
+.management-team li:first-child {
+    color: blue;
+}
+.management-team li:last-child {
+  color: red;
+}

@@ -1,0 +1,224 @@
+body {
+  width: 960px;
+  max-width: 100%;
+  margin: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  line-height: 2em;
+  background-color: #FFFFFF;
+}
+
+/* body {
+    /
+} */
+nav ul {
+    list-style-type: none; /* Remove bullets */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Horizontal spacing */
+    flex-direction: column;
+    gap: 20px; /* Adjust spacing between links */
+}
+
+/* Nav Items */
+nav ul li {
+    margin: 0;
+    padding: 0;
+}
+
+/* Nav Links */
+nav ul li a {
+    text-decoration: underline; /* Underline links */
+    display: block;
+
+}
+
+/* Active Class */
+nav ul li a.active {
+    color: #222E50; /* Active link color */
+    font-weight: bold;
+}
+
+/* Feature Page Lists (Unordered lists inside content) */
+.feature-description ul {
+    list-style-type: disc;
+    
+} 
+
+ul {
+    list-style-type: disc; 
+    padding: 0; /* Indent list items */    
+    margin: 0;          
+} 
+ul li {
+    margin-left: 60px;
+    padding: 0;
+}
+.main-menu, .submenu {
+    list-style: none;
+    padding-left: 40px;
+    margin: 0;
+}
+
+/* Hide the submenu by default */
+/* .submenu {
+    display: none;
+    padding-left: 20px; /* Indent submenu from main menu */
+/* }  */
+
+/* Show the submenu on hover */
+/* .main-menu li:hover .submenu {
+    display: block;
+} */
+
+h2 {
+    /* Colors */
+    background-color: #EFEFEF; /* Light grey background */
+    color: #B3679B;            /* Purple  text */
+    border: 1px solid #222E50; /* Dark blue border */
+    /* Structure */
+    border-radius: 10px;       /* Curved corners */
+    padding: 20px; /* Slight padding left (15px), others 10px */
+    margin-bottom: 20px;       /* Spacing below the heading */
+}
+
+a {color: #B3679B; }                /* Unvisited/General */
+a:visited { color:#B3679B; }        /* Visited */
+a:hover { color: #ff0000; }          /* Hover */
+#features {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    justify-content: space-between; /* Distributes space evenly */
+    flex-wrap: wrap; /* Allows items to wrap if needed */
+    box-sizing: border-box; 
+    width: 80%;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box; /*  Ensures padding/border are included in the width */
+    /* Add border, border-radius, and center text */
+    width: 33%;
+    border: 1px solid #222E50; /* Border color is #222E50 (dark blue) */
+    border-radius: 20px; /* Example radius, adjust as needed */
+    padding: 20px; /* Text indentation from line */
+    text-align: center; /* Center the text inside the feature item */
+    margin-bottom: 20px; /* Space between rows if wrapped */
+}
+.feature-item img {
+    display: block;
+    width: 100%; /* Make image take full width of the feature item */
+    height: auto; /* Maintain aspect ratio */
+    margin: 0;      
+}
+#testimonials {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    justify-content: space-between; /* Distributes space evenly */
+    flex-wrap: wrap; /* Allows items to wrap if needed */
+    box-sizing: border-box; 
+    width: 80%;
+}
+.feature-container {
+  background-color: #f2f2f2; /* */
+  align-items: center; ;        /* Centers text and inline elements (img) */
+  padding: 20px;  
+  flex-direction: column; /* Arrange elements vertically */
+        /* Center horizontally */
+  box-sizing: border-box; /*  Ensures padding/border are included in the width */
+    /* Add border, border-radius, and center text */
+  border-radius: 20px; /* Example radius, adjust as needed */ 
+  margin-bottom: 20px; /* Space between rows if wrapped */
+}
+/* Target the span with the class inside the feature item to bold the title */
+.feature-container .feature-title {
+    font-weight: bold; /* Bold the title */
+    display: block; /* Span is inline by default, making it block can help with centering/margins */
+    margin-bottom: 10px; /* Optional: space between title and description */
+}
+.styled-image {
+  width: 300px;                
+  height: auto;              
+  display: block;     
+  margin: 0 auto;    
+  border-radius: 20px;
+  }
+.comunity{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; /* Distributes space evenly */
+    flex-wrap: wrap; /* flex-wrap: wrap;Allows items to wrap if needed */
+}
+.community-item{
+    width: 38%;
+    box-sizing: border-box; /*  Ensures padding/border are included in the width */
+    /* Add border, border-radius, and center text */
+    border: 1px solid #222E50; /* Border color is #222E50 (dark blue) */
+    border-radius: 10px; /* Example radius, adjust as needed */
+    padding: 20px; /* Text indentation from line */
+    text-align: center; /* Center the text inside the feature item */
+    margin: 20px; /* Center the community item horizontally */
+} 
+
+.community-item img {
+    width: 100%; /* Make image take full width of the community item */
+    height: auto; /* Maintain aspect ratio */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.community-title {
+    font-weight: bold; /* Bold the title */
+    display: block; /* Span is inline by default, making it block can help with centering/margins */
+    margin-bottom: 10px; /* Optional: space between title and description */
+}
+
+.thick-line1 {
+    border: none; /* Remove default border */
+    background-color: #7CA982; /* Line color */
+    height: 8px; /* Line thickness */
+    margin-top: 0;
+    margin-bottom: 15px; /* Bottom margin */
+}
+
+.thick-line2 {
+    border: none; /* Remove default border */
+    background-color: #E6A563; /* Line color */
+    height: 8px; /* Line thickness */
+    margin-top: 0;
+    margin-bottom: 15px; /* Bottom margin */
+}
+
+.thick-line3 {
+    border: none; /* Remove default border */
+    background-color: #B36793;; /* Line color */
+    height: 8px; /* Line thickness */
+    margin-top: 0;
+    margin-bottom: 15px; /* Bottom margin */
+}
+
+#cat-care {
+    font-weight: bold;
+    text-align: center;
+}
+
+#quizzes {font-weight: bold;
+    text-align: center;
+}
+
+#community {
+    font-weight: bold;
+    text-align: center;
+}
+
+tr:not(:has(td[colspan])) td:first-child {
+    background-color: #f2f2f2;
+}
+td {
+    padding: 20px;
+}
+.back-to-top {
+  text-align: right;
+}
